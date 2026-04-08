@@ -1,0 +1,256 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: candara;
+    line-height: 1.5;
+    background-color: rgb(235, 232, 232);
+}
+/* ---Mon en-tete--- */
+.Mon-entete{
+    background-color:rgba(141, 66, 211, 0.842);
+    padding: 20px;
+    text-align: center;
+}
+.mon-logo img{
+    width: 90px;
+    border-radius: 50%;
+}
+.ma-navigation a{
+    padding: 0 20px;
+    text-decoration: none;
+    color: rgb(221, 215, 215);
+    transition: .3s;
+}
+.ma-navigation a:hover{
+    text-decoration: underline;
+    color: white;
+}
+/* ---Mon en-tete--- */
+
+/* ---Mon corps--- */
+/* --------------------------------------- corps navigation ------------------------*/
+.mon-corps{
+    padding: 0 15px;
+    max-width: 1080px;
+    margin: 0 auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+}
+.corps-navigation{
+    /*background-color: red;*/
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.corps-navigation a{
+    display: block;
+    width: 50%;
+    padding: 10px;
+    text-decoration: none;
+    color:rgb(158, 151, 151) ;
+}
+.corps-navigation a:hover, a.active{
+    border: 1px solid rgb(206, 203, 203);
+    background-color: white;
+    border-radius: 3px;
+}
+.corps-navigation a::before{
+    content: '';
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    background: url(image/fil_actualite.png) center center / contain no-repeat;
+    margin-right: 10px;
+    opacity: 0.6;
+}
+.corps-navigation .evenement::before{
+     background: url(image/evenement.png) center center / contain no-repeat;
+}
+.corps-navigation .amis::before{
+     background: url(image/groupe.png) center center / contain no-repeat;
+
+}
+.corps-navigation .message::before{
+    background: url(image/message.png) center center / contain no-repeat;
+}
+.corps-navigation .groupe::before{
+    background: url(image/groupe.png) center center / contain no-repeat;
+
+}
+/* --------------------------------------- corps navigation ------------------------*/
+/* ---------------------------------------------card--------------------------------*/
+.card{
+    margin-bottom: 15px;
+}
+.card-section{
+    margin-top: 20px;
+    background-color: white;
+}
+.card-entete{
+    display: flex;
+    padding: 10px;
+}
+.avatar img{
+    margin-right:20px;
+}
+.avatar-titre{
+    font-weight: bold;
+}
+.avatar-temps{
+    font-size: 12px;
+    color: rgb(177, 172, 172);
+}
+.card-corps img{
+    width: 100%;
+    height: 300px;
+    margin-bottom: 10px;
+}
+.card-corps p{
+    padding: 0 5px;
+    text-align: justify;
+}
+/* ------------------------------------------footer card----------------------------*/
+.card-pied{
+    padding: 10px;
+    border-top: 2px solid rgb(235, 232, 232);
+    display: flex;
+    justify-content:space-between;
+    margin-bottom: 20px;
+}
+.card-pied a{
+    text-decoration: none;
+}
+.card-pied a:hover{
+    text-decoration: underline;
+}
+.card-pied a::before{
+    content: '';
+    width: 17px;
+    height: 17px;
+    display:inline-block;
+    background: url(image/like.png) center center / contain no-repeat;
+    margin-right: 5px;
+    opacity: 0.6;;
+
+}
+.card-pied  .commentaire a::before{
+     background: url(image/commentaire.png) center center / contain no-repeat;
+}
+/* ------------------------------------------footer card----------------------------*/
+/* ---------------------------------------------card--------------------------------*/
+/*----------------------------------------------aside--------------------------------*/
+.aside{
+    /*background-color: white;*/
+    padding: 10px;
+}
+.aside p{
+    padding-bottom: 10px;
+}
+.aside hr{
+    border: 1px solid rgb(22, 21, 21);
+}
+.photo-amis{
+    width: 80px;
+    height: 90px;
+    border: 1px solid gray;
+    background-color: gray;
+    margin-right: 20px;
+}
+.sugestion{
+    margin-top: 15px;
+    display: flex;
+}
+.amis-nom{
+    font-weight: bold;
+}
+.amis-commun{
+    font-size: 12px;
+    color: gray;
+}
+.amis-ajout a{
+    font-size: 12px;
+    text-decoration: none;
+}
+.amis-ajout a:hover{
+    text-decoration: underline;
+}
+.amis-ajout a::before{
+    content: '';
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    background: url(image/userAdd.png) center center / contain no-repeat;
+    margin-right: 5px;
+}
+/*----------------------------------------------aside--------------------------------*/
+/* ---Mon corps--- */
+/*Media query de l'entete*/
+@media only screen and (min-width:560px) {
+    .Mon-entete{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+/*Media query de l'entete*/
+/*Media query de mon corps*/
+@media only screen and (min-width:1010px){
+    .mon-corps{
+       display: flex;
+       /*background-color: red;*/
+    }
+    .corps-navigation{
+        display: block;
+        /*width: 100%;*/
+        float: none;
+        width: 350px;
+        margin-right: 20px;
+        margin-top: 20px;
+    }
+    .corps-navigation a{
+        width: 100%;
+    }
+    .card{
+        width: 100%;
+    }
+    .aside{
+        width: 350px;
+        float: none;
+        margin-left: 20px;
+        margin-top: 20px;
+    }
+    
+}
+/*Media query de mon corps*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
